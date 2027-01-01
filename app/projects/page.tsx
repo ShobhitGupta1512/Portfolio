@@ -102,19 +102,34 @@ const projects: Project[] = [
   label: "REAL-TIME COMMUNICATION",
 },
 
-  {
-    id: "ai-resume-analyzer",
-    number: "03",
-    title: "AI Resume Analyzer",
-    tagline: "Turn a resume into actionable feedback.",
-    description:
-      "A resume analysis application designed to help users review their profile and identify areas to improve.",
-    tech: ["React", "Node.js", "MongoDB", "AI"],
-    github: "https://github.com/ShobhitGupta1512/ai-resume-analyser",
-    kind: "resume",
-    accent: "from-indigo-500/25 via-violet-500/10 to-slate-950",
-    label: "AI-ASSISTED TOOL",
-  },
+
+{
+  id: "ai-resume-analyzer",
+  number: "03",
+  title: "AI Resume Analyzer",
+  tagline: "Turn your resume into a career advantage.",
+  description:
+    "An AI-powered resume evaluation platform that parses PDF resumes, calculates ATS scores across eight evaluation dimensions, and compares candidate profiles against custom job roles and descriptions. Features skill-gap analysis, matched and missing keywords, and actionable AI-generated improvement recommendations powered by LLaMA 3.1 and Groq.",
+  tech: [
+    "React",
+    "Vite",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Zustand",
+    "Groq API",
+    "LLaMA 3.1",
+  ],
+  github: "https://github.com/ShobhitGupta1512/ai-resume-analyser",
+  liveDemo:
+    "https://ai-resume-analyser-shobhit-kumars-projects-e2c859cb.vercel.app/analysis",
+  kind: "resume",
+  accent: "from-indigo-500/25 via-violet-500/10 to-slate-950",
+  label: "AI-POWERED RESUME INTELLIGENCE",
+},
+
+
+
   {
     id: "classroom-dashboard",
     number: "04",
