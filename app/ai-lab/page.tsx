@@ -102,43 +102,28 @@ const projects: LabProject[] = [
 
   },
 
-  {
-
-    id: "ai-resume-analyzer",
-
-    number: "02",
-
-    title: "AI Resume Analyzer",
-
-    tagline: "Make your next application more intentional.",
-
-    description:
-
-      "An application designed to help job seekers review resumes against job descriptions and identify areas for improvement with AI-assisted feedback.",
-
-    tech: ["React", "Node.js", "Express.js", "MongoDB", "LLaMA AI"],
-
-    highlights: [
-
-      "Resume analysis workflow",
-
-      "Job-description comparison",
-
-      "AI-assisted improvement feedback",
-
-    ],
-
-    github: "https://github.com/ShobhitGupta1512/ai-resume-analyser",
-
-    Icon: BrainCircuit,
-
-    accent: "from-cyan-500/25 via-blue-500/10 to-slate-950",
-
-    label: "AI APPLICATION",
-
-    visual: "resume",
-
-  },
+{
+  id: "ai-resume-analyzer",
+  number: "02",
+  title: "AI Resume Analyzer",
+  tagline: "Turn a resume into a career advantage.",
+  description:
+    "An AI-powered resume evaluation platform that parses PDF resumes, calculates ATS scores across eight dimensions, and compares candidates with custom job roles and descriptions.",
+  tech: ["React", "Vite", "Node.js", "Express", "MongoDB", "Zustand", "Groq API", "LLaMA 3.1"],
+  highlights: [
+    "PDF resume parsing",
+    "ATS scoring and job-role comparison",
+    "Skill gaps, missing keywords, and improvement feedback",
+  ],
+  github:
+    "https://github.com/ShobhitGupta1512/ai-resume-analyser",
+  demo:
+    "https://ai-resume-analyser-shobhit-kumars-projects-e2c859cb.vercel.app/analysis",
+  Icon: BrainCircuit,
+  accent: "from-cyan-500/25 via-blue-500/10 to-slate-950",
+  label: "AI APPLICATION",
+  visual: "resume",
+},
 
   {
 
@@ -543,15 +528,11 @@ export default function AILabPage() {
             </div>
 
             <a
-
               href="https://github.com/ShobhitGupta1512?tab=repositories"
-
               target="_blank"
-
               rel="noopener noreferrer"
-
-              className="inline-flex w-fit items-center gap-2 text-sm font-medium transition-colors text-violet-700 hover:text-violet-900 dark:text-white/75 dark:hover:text-violet-700 dark:text-violet-200"
-
+              aria-label="Open Shobhit Kumar's GitHub repositories"
+              className="inline-flex w-fit items-center gap-2 text-sm font-medium transition-colors text-violet-700 hover:text-violet-900 dark:text-violet-200 dark:hover:text-violet-100"
             >
 
               All repositories <ArrowUpRight className="h-4 w-4" />
@@ -661,13 +642,10 @@ export default function AILabPage() {
                     <div className="mt-auto flex flex-wrap items-center gap-2 border-t border-slate-200 pt-5 dark:border-white/10">
 
                       <a
-
                         href={project.github}
-
                         target="_blank"
-
                         rel="noopener noreferrer"
-
+                        aria-label={`View ${project.title} source code on GitHub`}
                         className="inline-flex min-h-10 items-center gap-2 rounded-full border border-slate-300 px-4 text-xs font-semibold text-slate-700 transition hover:border-violet-400 hover:bg-violet-50 dark:border-white/15 dark:text-white/85 dark:hover:border-white/30 dark:hover:bg-white/[0.07]"
 
                       >
@@ -679,12 +657,10 @@ export default function AILabPage() {
                       {project.demo && (
 
                         <a
-
                           href={project.demo}
-
                           target="_blank"
-
                           rel="noopener noreferrer"
+                          aria-label={`Open ${project.title} live demo`}
 
                           className="inline-flex min-h-10 items-center gap-2 rounded-full bg-violet-600 px-4 text-xs font-semibold text-white transition hover:bg-violet-700 dark:bg-white dark:text-slate-950 dark:hover:bg-white/85"
 

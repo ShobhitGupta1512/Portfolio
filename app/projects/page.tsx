@@ -105,7 +105,7 @@ const projects: Project[] = [
 
 {
   id: "ai-resume-analyzer",
-  number: "04",
+  number: "03",
   title: "AI Resume Analyzer",
   tagline: "Turn your resume into a career advantage.",
   description:
@@ -132,7 +132,7 @@ const projects: Project[] = [
 
   {
     id: "classroom-dashboard",
-    number: "05",
+    number: "04",
     title: "Student Dashboard",
     tagline: "Student essentials, in one place.",
     description:
@@ -145,7 +145,7 @@ const projects: Project[] = [
   },
   {
     id: "zetpro",
-    number: "06",
+    number: "09",
     title: "ZETPRO",
     tagline: "A modern electronics shopping experience.",
     description:
@@ -159,7 +159,7 @@ const projects: Project[] = [
   },
   {
     id: "interior-ai",
-    number: "07",
+    number: "06",
     title: "Gen AI Home Interior Designer",
     tagline: "Imagine a room in a different way.",
     description:
@@ -172,7 +172,7 @@ const projects: Project[] = [
   },
   {
     id: "openatlas",
-    number: "08",
+    number: "07",
     title: "OpenAtlas",
     tagline: "Explore the world, one place at a time.",
     description:
@@ -185,7 +185,7 @@ const projects: Project[] = [
   },
   {
     id: "travel-website",
-    number: "09",
+    number: "08",
     title: "Travel Website",
     tagline: "Bring the next destination closer.",
     description:
@@ -198,7 +198,7 @@ const projects: Project[] = [
   },
   {
     id: "howold-ai",
-    number: "10",
+    number: "09",
     title: "HowOld.AI",
     tagline: "Explore computer vision through images.",
     description:
@@ -212,7 +212,7 @@ const projects: Project[] = [
   },
   {
     id: "classifyx",
-    number: "11",
+    number: "10",
     title: "ClassifyX",
     tagline: "Make image classification interactive.",
     description:
@@ -243,7 +243,7 @@ function ProjectVisual({ project }: { project: Project }) {
 
   return (
     <div
-      className={`relative isolate h-[210px] overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br ${project.accent} p-5 sm:h-[225px]`}
+      className={`relative isolate h-52.5 overflow-hidden rounded-2xl border border-white/10 bg-linear-to-br ${project.accent} p-5 sm:h-[225px]`}
     >
       <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full bg-white/[0.07] blur-3xl" />
       <div className="absolute -bottom-20 left-1/3 h-40 w-40 rounded-full bg-violet-400/[0.08] blur-3xl" />
@@ -487,7 +487,7 @@ export default function ProjectsPage() {
 
           <div className="mx-auto mt-12 grid max-w-lg grid-cols-3 divide-x divide-slate-200 border-y border-slate-200 py-5 dark:divide-white/10 dark:border-white/10">
             <div className="px-3">
-              <p className="text-2xl font-semibold tracking-tight">{projects.length}</p>
+              <p className="text-2xl font-semibold tracking-tight">10</p>
               <p className="mt-1 text-xs text-slate-500 dark:text-white/45">
                 Projects
               </p>
@@ -530,7 +530,7 @@ export default function ProjectsPage() {
           </div>
         </div>
 
-        <div className="mt-20 overflow-hidden rounded-[28px] border border-slate-200 bg-gradient-to-br from-white to-slate-100 p-7 shadow-sm dark:border-white/10 dark:from-white/[0.07] dark:to-white/[0.02] sm:p-10 lg:p-12">
+        <div className="mt-20 overflow-hidden rounded-[28px] border border-slate-200 bg-linear-to-br from-white to-slate-100 p-7 shadow-sm dark:border-white/10 dark:from-white/[0.07] dark:to-white/[0.02] sm:p-10 lg:p-12">
           <div className="flex flex-col justify-between gap-7 sm:flex-row sm:items-center">
             <div className="max-w-2xl">
               <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl border border-violet-200 bg-violet-50 dark:border-white/10 dark:bg-white/[0.05]">
