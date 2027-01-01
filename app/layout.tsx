@@ -2,8 +2,6 @@ import type { ReactNode } from "react"
 import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono, Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
-// Next.js handles this stylesheet import at build time; TypeScript may not resolve it.
-// @ts-expect-error
 import "./globals.css"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"

@@ -105,7 +105,7 @@ const projects: Project[] = [
 
 {
   id: "ai-resume-analyzer",
-  number: "03",
+  number: "04",
   title: "AI Resume Analyzer",
   tagline: "Turn your resume into a career advantage.",
   description:
@@ -132,7 +132,7 @@ const projects: Project[] = [
 
   {
     id: "classroom-dashboard",
-    number: "04",
+    number: "05",
     title: "Student Dashboard",
     tagline: "Student essentials, in one place.",
     description:
@@ -145,7 +145,7 @@ const projects: Project[] = [
   },
   {
     id: "zetpro",
-    number: "09",
+    number: "06",
     title: "ZETPRO",
     tagline: "A modern electronics shopping experience.",
     description:
@@ -159,7 +159,7 @@ const projects: Project[] = [
   },
   {
     id: "interior-ai",
-    number: "06",
+    number: "07",
     title: "Gen AI Home Interior Designer",
     tagline: "Imagine a room in a different way.",
     description:
@@ -172,7 +172,7 @@ const projects: Project[] = [
   },
   {
     id: "openatlas",
-    number: "07",
+    number: "08",
     title: "OpenAtlas",
     tagline: "Explore the world, one place at a time.",
     description:
@@ -185,7 +185,7 @@ const projects: Project[] = [
   },
   {
     id: "travel-website",
-    number: "08",
+    number: "09",
     title: "Travel Website",
     tagline: "Bring the next destination closer.",
     description:
@@ -198,7 +198,7 @@ const projects: Project[] = [
   },
   {
     id: "howold-ai",
-    number: "09",
+    number: "10",
     title: "HowOld.AI",
     tagline: "Explore computer vision through images.",
     description:
@@ -212,7 +212,7 @@ const projects: Project[] = [
   },
   {
     id: "classifyx",
-    number: "10",
+    number: "11",
     title: "ClassifyX",
     tagline: "Make image classification interactive.",
     description:
@@ -487,7 +487,7 @@ export default function ProjectsPage() {
 
           <div className="mx-auto mt-12 grid max-w-lg grid-cols-3 divide-x divide-slate-200 border-y border-slate-200 py-5 dark:divide-white/10 dark:border-white/10">
             <div className="px-3">
-              <p className="text-2xl font-semibold tracking-tight">10</p>
+              <p className="text-2xl font-semibold tracking-tight">{projects.length}</p>
               <p className="mt-1 text-xs text-slate-500 dark:text-white/45">
                 Projects
               </p>

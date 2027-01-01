@@ -1,5 +1,4 @@
 
-// @ts-expect-error CSS side-effect imports are handled by the Next.js bundler.
 import "./loading.css";
 
 const steps = [

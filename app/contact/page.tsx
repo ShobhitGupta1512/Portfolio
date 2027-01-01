@@ -35,6 +35,7 @@ export default function ContactPage() {
     email: "",
     message: "",
   })
+  const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -45,38 +46,45 @@ export default function ContactPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
 
-    if (!formData.fullName || !formData.email || !formData.message) {
+    if (!formData.fullName.trim() || !formData.email.trim() || !formData.message.trim()) {
       alert("Please fill in all fields")
       return
     }
 
     try {
-      setIsSubmitted(true)
+      setIsSubmitting(true)
+      setIsSubmitted(false)
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          fullName: formData.fullName.trim(),
+          email: formData.email.trim(),
+          message: formData.message.trim(),
+        }),
       })
 
       const data = await response.json()
 
       if (!response.ok) {
         alert(`Error: ${data.error || "Failed to send email"}`)
-        setIsSubmitted(false)
+        setIsSubmitting(false)
         return
       }
 
       alert("Message sent successfully! I'll get back to you soon.")
       setFormData({ fullName: "", email: "", message: "" })
+      setIsSubmitting(false)
+      setIsSubmitted(true)
       setTimeout(() => {
         setIsSubmitted(false)
       }, 2000)
     } catch (error) {
       alert("Failed to send message. Please try again.")
       console.error("Contact form error:", error)
-      setIsSubmitted(false)
+      setIsSubmitting(false)
     }
   }
 
@@ -118,6 +126,7 @@ export default function ContactPage() {
                     type="text"
                     id="fullName"
                     name="fullName"
+                    required
                     value={formData.fullName}
                     onChange={handleChange}
                     placeholder="Shobhit Kumar"
@@ -133,9 +142,10 @@ export default function ContactPage() {
                     type="email"
                     id="email"
                     name="email"
+                    required
                     value={formData.email}
                     onChange={handleChange}
-                    placeholder="hello@example.com"
+                    placeholder="you@example.com"
                     className="w-full px-4 py-3 rounded-lg bg-secondary/50 border border-border hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30 transition-all"
                   />
                 </div>
@@ -147,6 +157,7 @@ export default function ContactPage() {
                   <textarea
                     id="message"
                     name="message"
+                    required
                     value={formData.message}
                     onChange={handleChange}
                     placeholder="Tell me about your project..."
@@ -155,8 +166,8 @@ export default function ContactPage() {
                   />
                 </div>
 
-                <Button type="submit" size="lg" className="w-full group" disabled={isSubmitted}>
-                  {isSubmitted ? "Message Sent! 🎉" : "Send Message"}
+                <Button type="submit" size="lg" className="w-full group" disabled={isSubmitting}>
+                  {isSubmitting ? "Sending..." : isSubmitted ? "Message Sent! 🎉" : "Send Message"}
                   <ArrowRight className={`ml-2 h-5 w-5 transition-transform ${isSubmitted ? "text-green-400" : ""}`} />
                 </Button>
 
@@ -193,10 +204,10 @@ export default function ContactPage() {
             <div className="space-y-3">
               <p className="font-semibold text-lg">Prefer direct contact?</p>
               <div className="space-y-2">
-                <Link href="mailto:hello@example.com">
+                <Link href="mailto:shobhitkumargupta1111@gmail.com">
                   <Button variant="outline" className="w-full justify-start group bg-transparent">
                     <Mail className="mr-3 h-5 w-5" />
-                    hello@example.com
+                    shobhitkumargupta1111@gmail.com
                     <ArrowRight className="ml-auto h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </Button>
                 </Link>
